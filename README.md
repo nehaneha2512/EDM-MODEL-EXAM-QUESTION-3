@@ -51,7 +51,6 @@ Thus, the given sketch is drawn and drafted using Fusion 360 tool.
 <img width="993" height="710" alt="image" src="https://github.com/user-attachments/assets/10b049a1-e599-48c9-8cca-b383f790c8fd" />
 
 
-<img width="801" height="563" alt="Screenshot 2026-11-30 091310" src="https://github.com/user-attachments/assets/e4e5c329-c834-487b-bc15-23403cb5a7ec" />
 
 
 
